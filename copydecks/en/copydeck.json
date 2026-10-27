@@ -33,6 +33,7 @@
     "copydeckNotLoaded": "Copydeck not loaded",
     "suggestedFix": "Suggested fix"
   },
+  
   "errors": {
     "NameError": {
       "variants": [
